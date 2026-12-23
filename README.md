@@ -11,4 +11,4 @@
 <a href="https://yaqzans.github.io/gladiator-kricket-port/"><picture><source media="(prefers-color-scheme: dark)" srcset="tiles/gladiator-kricket-port-dark.webp"><img src="tiles/gladiator-kricket-port-light.webp" width="49%" alt="Gladiator Kricket: a 2011 phone game ported to Android"></picture></a>
 </p>
 
-<p align="center"><a href="https://yaqzans.github.io/apps/">Open the full store</a> or see the <a href="https://yaqzans.github.io">map of my projects and papers</a>.</p>
+<p align="center"><a href="https://yaqzans.github.io/apps/">See the full website</a></p>
